@@ -11,7 +11,7 @@
       "tintColor": "007AFF",
       "subtitle": "Super tolles webradio",
       "description": "Das ist ein super Webradio",
-      "localizedDescription": "2026-04-15T11:37:13+02:00",
+      "localizedDescription": "2026-12-02T18:38:14+01:00",
       "versions": [
         {
           "version": "9.0.0",
@@ -39,6 +39,5 @@
         }
       ]
     }
-  ],
-  "localizedDescription": "2026-12-02T18:38:14+01:00"
+  ]
 }
