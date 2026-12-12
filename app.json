@@ -11,12 +11,12 @@
       "tintColor": "007AFF",
       "subtitle": "Super tolles webradio",
       "description": "Das ist ein super Webradio",
-      "localizedDescription": "2026-12-10T17:00:32+01:00",
+      "localizedDescription": "2026-12-12T08:20:38+01:00",
       "versions": [
         {
           "version": "9.0.0",
           "buildVersion": "9",
-          "date": "2026-12-10T17:00:32+01:00",
+          "date": "2026-12-12T08:20:38+01:00",
           "downloadURL": "https://christopherkarger.github.io/webradio-native-pages/versions/9.ipa",
           "localizedDescription": "Refresh after adding station",
           "size": 19734664
